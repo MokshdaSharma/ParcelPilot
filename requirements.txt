@@ -1,0 +1,25 @@
+# ===== Phase A: Data Ingestion =====
+PyMuPDF>=1.24.0          # PDF text extraction (import fitz)
+openpyxl>=3.1.0          # Excel workbook parsing
+
+# ===== Phase B-F: Database, Tools, Access Control =====
+pydantic>=2.0            # Data models, session identity, validation
+
+# ===== Phase E: Retrieval & Embeddings =====
+sentence-transformers>=2.2.0   # Text embedding (all-MiniLM-L6-v2)
+faiss-cpu>=1.7.0               # Vector similarity search
+numpy>=1.23.0                  # Array operations (FAISS dependency)
+
+# ===== Phase G: Agent / LLM Client =====
+ollama>=0.3.0            # Local LLM client (Ollama Python SDK)
+httpx>=0.27.0            # HTTP client for Ollama fallback
+
+# ===== Phase H: Streamlit UI =====
+streamlit>=1.36.0        # Chat UI + dashboard
+
+# ===== Testing =====
+pytest>=8.0              # Test runner
+pytest-cov>=5.0          # Coverage reporting
+
+# ===== Utilities =====
+python-dotenv>=1.0.0     # Environment variable management (no secrets, just config)
